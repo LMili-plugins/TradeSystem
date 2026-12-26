@@ -1,0 +1,1 @@
+{"dependencies": [], "id": "codingair.tradesystem", "mainClass": "de.codingair.tradesystem.spigot.TradeSystem", "name": "TradeSystem", "publisher": "CodingAir", "trust": "LOCAL", "type": "plugin", "version": "${project.version}"}
